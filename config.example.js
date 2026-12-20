@@ -4,4 +4,3 @@ window.ENV = {
   CLOUDINARY_CLOUD_NAME: "your-cloud-name",
   CLOUDINARY_UPLOAD_PRESET: "your_unsigned_preset"
 };
-
