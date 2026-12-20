@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+env.js
+.vercel
+node_modules
