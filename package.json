@@ -1,0 +1,9 @@
+{
+  "name": "almarani-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node server.js"
+  }
+}

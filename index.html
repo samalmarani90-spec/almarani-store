@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="المراني للعطور — نفحات مختارة بعناية، تصلك أينما كنت.">
+  <title>المراني للعطور | نفحات تبقى</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="env.js"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+  <div class="announcement">تفاصيل صغيرة تصنع فرقًا كبيرًا — اكتشف مجموعتنا الجديدة</div>
+  <header class="site-header">
+    <a class="brand-mark" href="#" aria-label="المراني للعطور - الرئيسية">
+      <span class="brand-icon" aria-hidden="true">م</span>
+      <span><strong>المراني</strong><small>للعطور</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+      <a href="#collection">المتجر</a><a href="#story">حكايتنا</a><a href="#footer">تواصل معنا</a>
+    </nav>
+    <div class="header-actions">
+      <label class="branch-picker"><span>فرعك</span><select id="branchSelect" aria-label="اختر الفرع"></select></label>
+      <button class="icon-button" id="themeToggle" aria-label="تبديل المظهر" title="تبديل المظهر"><svg viewBox="0 0 24 24"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg></button>
+      <button class="icon-button" id="favoritesButton" aria-label="المفضلة"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11a4.6 4.6 0 0 1 8.8-1.9 4.6 4.6 0 0 1 8.8 1.9Z"/></svg><i class="count-badge" id="favoriteCount">0</i></button>
+      <button class="icon-button cart-trigger" id="cartButton" aria-label="سلة التسوق"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><i class="count-badge" id="cartCount">0</i></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <aside class="side-menu" id="sideMenu" aria-hidden="true">
+    <button class="close-button" id="closeMenu" aria-label="إغلاق القائمة">×</button>
+    <div class="side-brand">المراني <span>للعطور</span></div>
+    <a href="#collection" class="side-link">تسوّق العطور</a>
+    <a href="#story" class="side-link">حكايتنا</a>
+    <button class="side-link hidden" id="adminOpen">لوحة التحكم</button>
+    <button class="side-link hidden" id="adminLoginOpen">دخول الإدارة</button>
+    <button class="side-link hidden" id="adminLogout">تسجيل الخروج</button>
+    <p class="side-note">نفحات مختارة بعناية، وذكريات تدوم.</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> عطرٌ يشبهك</p>
+        <h1>اترك أثرًا<br>لا يُنسى.</h1>
+        <p class="hero-description">لأن لكل حكاية نفحتها الخاصة. اكتشف عطورًا صُنعت لترافق أجمل لحظاتك.</p>
+        <a class="button button-dark" href="#collection">اكتشف المجموعة <span>←</span></a>
+        <div class="hero-note"><span class="note-line"></span><span>نفحات مختارة<br>بعناية من أجلك</span></div>
+      </div>
+      <div class="hero-art" aria-label="عطر مميز">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="hero-sun"></div><div class="hero-bottle"><span>AL<br>MARANI</span><i></i></div>
+        <div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div>
+        <div class="art-caption">COLLECTION<br><b>NO. 01</b></div>
+        <div class="art-stamp">EAU DE<br>PARFUM</div>
+      </div>
+      <div class="hero-scroll"><span></span> مرّر لاكتشاف المزيد</div>
+    </section>
+
+    <section class="benefits" aria-label="مميزات المتجر">
+      <div><span class="benefit-icon">✳</span><span><b>عطور أصلية</b><small>مختارة بجودة عالية</small></span></div>
+      <div><span class="benefit-icon">⌁</span><span><b>توصيل سريع</b><small>إلى باب منزلك</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>هدية مميزة</b><small>لمن تحب</small></span></div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> اختياراتنا</p><h2>عطور تحمل حكاية</h2></div>
+        <p>اختر نفحتك المفضلة، ودعها تحكي عنك.</p>
+      </div>
+      <div class="collection-tools">
+        <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg><input id="searchInput" type="search" placeholder="ابحث عن عطر..." aria-label="ابحث عن عطر"></label>
+        <div class="tool-right"><div class="category-tabs" id="categoryTabs"><button class="active" data-category="all">الكل</button></div><label class="sort-select">ترتيب حسب <select id="sortSelect"><option value="featured">الأحدث</option><option value="price-low">السعر: الأقل</option><option value="price-high">السعر: الأعلى</option><option value="name">الاسم</option></select></label></div>
+      </div>
+      <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><span>✳</span><h3>لا توجد عطور هنا بعد</h3><p>جرّب البحث بكلمات مختلفة أو اختر فرعًا آخر.</p></div>
+      <p class="data-status" id="dataStatus" aria-live="polite"></p>
+    </section>
+
+    <section class="story section-wrap" id="story">
+      <div class="story-art"><div class="story-circle"></div><div class="story-bottle"><span>AL MARANI</span></div><span class="story-label">A SCENT<br>TO REMEMBER</span></div>
+      <div class="story-copy"><p class="eyebrow"><span></span> حكايتنا</p><h2>العطر ليس رائحةً فقط،<br>بل ذكرى تعود.</h2><p>في المراني، نؤمن أن العطر يختصر لحظات كثيرة. لذلك نختار لكم نفحات تجمع بين الأصالة والتفرّد، لتكون جزءًا من حكايتكم اليومية.</p><a class="text-link" href="#collection">تعرّف على اختياراتنا <span>←</span></a></div>
+    </section>
+
+    <section class="newsletter section-wrap">
+      <div><p class="eyebrow"><span></span> ابقَ على اطلاع</p><h2>نفحات جديدة، أولًا بأول.</h2><p>تابعنا على إنستغرام واكتشف أحدث اختياراتنا.</p></div>
+      <a class="button button-light" id="instagramLink" href="#" target="_blank" rel="noreferrer">تابعنا على إنستغرام <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer id="footer"><a class="brand-mark footer-brand" href="#"><span class="brand-icon">م</span><span><strong>المراني</strong><small>للعطور</small></span></a><p>نفحات تبقى، وذكريات لا تُنسى.</p><span>© <span id="year"></span> المراني للعطور</span></footer>
+
+  <div class="overlay hidden" id="productOverlay" role="dialog" aria-modal="true" aria-label="تفاصيل المنتج"><div class="dialog product-dialog"><button class="close-button dialog-close" data-close="productOverlay" aria-label="إغلاق">×</button><div id="productDetails"></div></div></div>
+  <div class="overlay hidden" id="cartOverlay" role="dialog" aria-modal="true" aria-label="سلة التسوق"><div class="dialog cart-dialog"><button class="close-button dialog-close" data-close="cartOverlay" aria-label="إغلاق">×</button><p class="eyebrow"><span></span> مشترياتك</p><h2>سلة التسوق</h2><div id="cartItems"></div><div class="cart-total"><span>الإجمالي</span><strong id="cartTotal">0 ر.س</strong></div><div class="checkout-fields"><input id="customerName" autocomplete="name" placeholder="الاسم الكامل" required><input id="customerPhone" type="tel" autocomplete="tel" placeholder="رقم الهاتف" required></div><button class="button button-dark full-button" id="checkoutButton">أكمل الطلب عبر واتساب <span>↗</span></button></div></div>
+  <div class="overlay hidden" id="adminOverlay" role="dialog" aria-modal="true" aria-label="لوحة التحكم"><div class="dialog admin-dialog"><button class="close-button dialog-close" data-close="adminOverlay" aria-label="إغلاق">×</button><div id="adminContent"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

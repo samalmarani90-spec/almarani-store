@@ -1,0 +1,29 @@
+{
+  "brands": [
+    { "id": "almarani", "name_ar": "المراني", "name_en": "Almarani", "logo_url": "" }
+  ],
+  "branches": [
+    { "id": "riyadh", "name": "فرع الرياض", "whatsapp": "966500000000", "address": "الرياض", "is_active": true }
+  ],
+  "products": [
+    {
+      "id": "sample-oud",
+      "name": "نفحات العود",
+      "description": "مزيج دافئ من العود الفاخر والعنبر، يترك أثرًا أنيقًا يدوم طوال اليوم.",
+      "price": 285,
+      "discount": 0,
+      "stock": 12,
+      "brand_id": "almarani",
+      "branch_id": "riyadh",
+      "image_public_id": "almarani/sample-oud",
+      "category": "شرقي",
+      "is_active": true
+    }
+  ],
+  "settings": {
+    "brand_name": "المراني للعطور",
+    "whatsapp": "966500000000",
+    "instagram": "",
+    "wallets": {}
+  }
+}
